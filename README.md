@@ -88,6 +88,6 @@ The Gemini model generates three practical use cases of Redis in FastAPI backend
 
 ## 👩‍💻 Author
 
-**Bhoomika Pawar**
+**Bhumika Pawar**
 
 GitHub: [@pawarbhumika](https://github.com/pawarbhumika)
